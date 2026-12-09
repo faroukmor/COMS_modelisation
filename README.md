@@ -51,6 +51,7 @@ The application needs an Oracle database, so cloning the repository is not enoug
 1. **JDK 24** (`java -version`)
 2. **Maven** (`mvn -version`)
 3. **Oracle Database** (11g XE or later) with the SQL*Plus tool
+4. **Modelio 6.2** (for the ziped file)
 
 ### 1. Get the code
 
